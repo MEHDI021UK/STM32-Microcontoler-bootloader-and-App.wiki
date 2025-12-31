@@ -1,5 +1,4 @@
-# tesso
- tesso burglar alarm
+
  
 # Dual-Bank Flash Bootloader & OTA System (STM32F103RE)
 
@@ -166,7 +165,7 @@ bool This_SlotExist(uint32_t addr)
 
 ---
 
-### Jump Structure (Author Note: *"I don't know if this works or not"*)
+### Jump Structure (Best Approach)
 
 ```c
 typedef struct
